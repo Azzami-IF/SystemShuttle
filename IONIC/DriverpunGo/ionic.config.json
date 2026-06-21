@@ -1,0 +1,7 @@
+{
+  "name": "DriverpunGo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

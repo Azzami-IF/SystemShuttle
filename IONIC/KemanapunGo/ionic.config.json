@@ -1,0 +1,7 @@
+{
+  "name": "KemanapunGo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
